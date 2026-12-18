@@ -45,13 +45,9 @@ def get_angles(self) -> int:
 python -m unittest -v test.py
 ```
 #### 4. Скріни:
-![](screen_1/scr.png)
-![](screen_1/scr2.png)
+
 ![](screen_1/scr3.png)
-![](screen_1/scr4.png)
-![](screen_1/scr5.png)
-![](screen_1/scr6.png)
-![](screen_1/scr7.png)
+
 
 #### `subTest` дозволяє запустити один тест для кількох наборів даних і точно показує який з них не пройшов, замість того щоб зупинятись на першій помилці.
 
