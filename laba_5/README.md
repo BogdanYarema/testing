@@ -106,7 +106,6 @@ jobs:
 Скріни
 
 ![Фото 1](./im1.jpg)
-![Фото 2](./im2.jpg)
 
 
 [![Python Application CI](https://github.com/BogdanYarema/testing/actions/workflows/python-app.yml/badge.svg)](https://github.com/BogdanYarema/testing/actions/workflows/python-app.yml)
