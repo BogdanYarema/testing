@@ -29,7 +29,7 @@ def test_figure_length_10(figure_length_10):
 def test_figure_type_length_10(figure_length_10):
     assert figure_length_10.type == "квадрат"
 ```
-![](photo/src1.2.png)
+
 
 #### 2. Маркер `unit`
 Додав маркер `unit` до двох тестів (`test_triangle_type` та `test_square_angles`) та зареєстрував його у файлі `pytest.ini`:
@@ -44,7 +44,6 @@ poetry run pytest -m unit -v
 ```
 Результат: `2 passed, 12 deselected` — виконались лише два тести з маркером, решту 12 тестів було пропущено.
 
-![](photo/src1.3.png)
 
 #### 3. Fixture зі `scope="module"`
 ```python
