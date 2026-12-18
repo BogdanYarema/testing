@@ -102,12 +102,7 @@ jobs:
       - name: Second Step
         run: echo "Second job executed successfully!"
 ```
-## Скріншоти:
-![Скріншот 1](images/im1.png)
-![Скріншот 2](images/im2.png)
-![Скріншот 3](images/im3.png)
-[![Python Application CI](https://github.com/NazarNb/repository-oop/actions/workflows/python-app.yml/badge.svg)](https://github.com/NazarNb/repository-oop/actions/workflows/python-app.yml)
----
+
 
 ### **Висновки**
 У ході виконання лабораторної роботи було успішно засвоєно роботу з хмарним інструментом інтеграції та розгортання **GitHub Actions**. Здійснено практичне налаштування автоматичного тестування коду, вивчено механізми тригерів `push`, `workflow_dispatch` та `schedule`, а також опановано керування залежностями завдань та умовне виконання кроків (`Skipped status`). Усі створені конвеєри перевірено та успішно виконано в репозиторії.
